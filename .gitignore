@@ -1,0 +1,11 @@
+.DS_Store
+dist/server/
+.openai/
+.env*
+.dev.vars*
+.wrangler/
+node_modules/
+*.json
+!drizzle/meta/*.json
+*.db
+*.sqlite*
